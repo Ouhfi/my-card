@@ -1,0 +1,40 @@
+body {
+    background:#f4f4f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: sans-serif;
+}
+
+.card {
+    background: rgb(5, 113, 237);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 250px;
+}
+
+.avatar {
+    width: 80px;
+    border-radius: 50%; 
+}
+
+.tag {
+    background: #f6062a;
+    color: white;
+    padding: 3px 10px;
+    border-radius: 10px;
+    font-size: 12px;
+}
+
+button {
+    margin-top: 10px;
+    cursor: pointer;
+    background: #04ea36;
+    color: white;
+    border: none;
+    padding: 8px;
+    border-radius: 5px;
+}
